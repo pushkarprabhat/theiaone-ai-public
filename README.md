@@ -1,2 +1,9 @@
-# theiaone-ai-public
-Public documents for TheiaOne AI Systems LLP (privacy policies, terms, and other public-facing content)
+# TheiaOne AI — Public Documents
+
+Public-facing documents for TheiaOne AI Systems LLP products.
+
+## Products
+
+- [Arcade Shell Privacy Policy](./arcade-shell/privacy-policy.md)
+
+Additional product folders will be added as needed.
